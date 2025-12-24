@@ -1,0 +1,8 @@
+if [ -z "$1" ]; then
+	echo "Use: `pypx <command>`"
+	exit 1
+fi
+
+source venv/bin/activate
+"$@"
+deactivate
